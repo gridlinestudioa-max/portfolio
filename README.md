@@ -1,8 +1,7 @@
-# Will Potter Design — will-potter.com
+# William Potter — Portfolio (will-potter.com)
 
-Site for Will Potter Design, the one-person design studio of William "Will" Potter
-(Chicago): branding and identity, brand guides, marketing and print, mockups and
-concept renders, website design and build, and car livery.
+Portfolio site of William "Will" Potter (Chicago): branding, print, renders and
+visualization, web, and livery work.
 
 ## Pages
 
@@ -10,10 +9,9 @@ Each page is a folder with an `index.html`, so URLs are clean:
 
 - `index.html` → `/` — landing page
 - `work/index.html` → `/work/` — project index, grouped by type of work
-- `services/index.html` → `/services/` — services and "How pricing works"
-- `about/index.html` → `/about/` — studio story, experience timeline, résumé/portfolio downloads
+- `about/index.html` → `/about/` — experience timeline, résumé/portfolio downloads
   (`William-Potter-Resume.pdf`, `William-Potter-CV.pdf`, `William-Potter-Portfolio*.pdf`)
-- `contact/index.html` → `/contact/` — request a quote
+- `contact/index.html` → `/contact/` — contact details
 - `work/<project>/index.html` → `/work/<project>/` — individual case studies
 
 Pages link to shared files with root-relative paths (`/assets/…`, `/support.js`),
@@ -27,7 +25,7 @@ the folders, not the stubs.
 
 - `assets/` — all images used by the site
 - `support.js`, `lightbox.js` — runtime scripts (required)
-- `favicon.png`, `apple-touch-icon.png`, `assets/logo-mark.png` (logo mark), `sitemap.xml`, `robots.txt`
+- `favicon.png`, `apple-touch-icon.png`, `sitemap.xml`, `robots.txt`
 
 > `uploads/` holds original source material (renders, boards, PDFs). It is
 > kept locally but excluded from the repo via `.gitignore`, so nothing linked
